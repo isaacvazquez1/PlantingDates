@@ -163,8 +163,22 @@
 	\includegraphics[width=0.9\textwidth]{images/Production.png}
 \end{frame}
 
+\begin{frame}{Desfase de las estaciones del año}
+	\vspace{-0.7cm}
+	\begin{center}
+		\includegraphics[scale=0.41]{images/Seasons.png}
+	\end{center}
+	{\hfill \scriptsize Fuente: Wang \textit{et al.} (2021).}
+\end{frame}
 
-
+\begin{frame}{Zona climáticas}
+	\vspace{-0.7cm}
+	\begin{center}
+		\includegraphics[height=0.7\textheight]{images/Poleward movement.png}
+	\end{center}
+	{\hfill \scriptsize Fuente: ONU (2021); Rubel \textit{et al.} (2010).}
+\end{frame}
+%Rubel F and Kottek M (2010). Observed and projected climate shifts 1901-2100 depicted by world maps of the  Köppen-Geiger climate classification. Meteorologische Zeitschrift. 135–141.
 {
 	\setbeamertemplate{background canvas}{
 		\begin{tikzpicture}[remember picture,overlay]
@@ -256,9 +270,42 @@
 \end{frame}
 
 
+\begin{frame}{Cambio estructural}
+\vspace*{-0.7cm}
+\begin{columns}
+	\column{0.7\textwidth}
+	\raggedleft\includegraphics[height=0.9\textheight]{1988Break.pdf}
+	\column{0.35\textwidth}
+	\raggedright{El cambio estructural es consistente con lo previamente reportado por Chmielewski \textit{et al.} (2004); Menzel \textit{et al.} (2020); Reid \textit{et al.} (2015); Wu \textit{et al.} (2016).}
+\end{columns}
+\end{frame}
+
+
 \begin{frame}{}
 	\centering\Huge ¿Cómo determinar los periodos de siembra?
 \end{frame}
+
+
+
+\begin{frame}{Calendarios agrícolas basados en modelos}
+	\begin{columns}
+		\column{0.5\textwidth}
+		\begin{center}
+			\begin{tikzpicture}
+				\draw<1>[blue, very thick] (0,0) circle (1.5);
+				\node<1> at (0,2) {Estructura cíclica.};
+			\end{tikzpicture}
+		\end{center}
+		\column{0.5\textwidth}
+		La dirección $\theta$ del día del año
+		\[\theta= \arctan\left(\frac{f(X_{G_{\sin(\theta)}}, X_{C_{\sin(\theta)}})}{g(X_{G_{\cos(\theta)}}, X_{C_{\cos(\theta)}})}\right),\]
+		donde $X_G$ denota las variables geográficas mientras que  $X_C$ denota las variables climáticas. Además, las funciones $f$ y $g$ se obtienen a través del algoritmo Random Forest. 
+	\end{columns}
+	\begin{center}
+		Los trabajos de Cintas \textit{et al.} (2021) y de Franch \textit{et al.} (2022), basados en la metodología de Cremers \textit{et al.} (2018).
+	\end{center}
+\end{frame}
+
 
 \begin{frame}
 	\vspace{-1cm}
@@ -1179,6 +1226,22 @@
 	\includegraphics[height=0.8\textheight]{[Brandenburg][Euclidean][Raw]Aggregated_average_temperature.png}
 \end{frame}
 
+
+\begin{frame}{Comparaciones intragrupales históricas: Tendencia}
+	\vspace{-0.7cm}
+	\begin{columns}[c]
+		\column{0.48\textwidth}
+		\centering
+		\includegraphics[width=1\textwidth]{[Brandenburg][Euclidean][Raw]Aggregated_relative_humidity.png}
+		Humedad relativa
+		\column{0.48\textwidth}
+		\centering
+		\hspace{-0.8cm}
+		\includegraphics[width=1\textwidth]{[Brandenburg][Euclidean][Raw]Aggregated_soil_temperature_5cm.png}
+		Temperatura del suelo
+	\end{columns}
+\end{frame}
+
 \begin{frame}{Comparaciones intragrupales anuales: Humedad del suelo}
 	\vspace{-0.7cm}
 	\centering
@@ -1204,6 +1267,17 @@
 		\includegraphics[width=\textwidth]{Poster2.png}
 		
 	\end{columns}
+\end{frame}
+
+
+\begin{frame}{Trabajo futuro}
+	\vspace{-0.7cm}\begin{itemize}
+		\item Criterio Markoviano de permanencia.
+		\item Criterio de disponibilidad de tiempo.
+		\item Criterio de alcanzabilidad fenológica eventual.
+		\pause \item Estudiar las predicciones de periodos para 2026 y caracterizar sus diferencias.
+		\pause\item Estructurar el trabajo en formato de artículo.
+	\end{itemize}
 \end{frame}
 
 \begin{frame}{Revistas indexadas}

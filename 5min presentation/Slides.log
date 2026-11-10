@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.19)  5 NOV 2026 12:36
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.19)  10 NOV 2026 16:58
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1871,36 +1871,71 @@ Overfull \vbox (7.58064pt too high) detected at line 164
 
 pdfTeX warning: pdflatex.exe (file ./images/Production.png): large interlaced P
 NG might cause out of memory (use non-interlaced PNG to fix this)
->] [5
+>]
+<images/Seasons.png, id=58, 923.1288pt x 448.074pt>
+File: images/Seasons.png Graphic file (type png)
+<use images/Seasons.png>
+Package pdftex.def Info: images/Seasons.png  used on input line 172.
+(pdftex.def)             Requested size: 378.48526pt x 183.71152pt.
+ [5
+
+ <./images/Seasons.png>]
+<images/Poleward movement.png, id=67, 820.2645pt x 492.03825pt>
+File: images/Poleward movement.png Graphic file (type png)
+<use images/Poleward movement.png>
+Package pdftex.def Info: images/Poleward movement.png  used on input line 180.
+(pdftex.def)             Requested size: 294.15602pt x 176.45158pt.
+ [6
+
+ <./images/Poleward movement.png>] [7
 
 ]
-<images/Sowing_dates_distribution_per_year.png, id=73, 505.1673pt x 528.5346pt>
+<images/Sowing_dates_distribution_per_year.png, id=88, 505.1673pt x 528.5346pt>
 
 File: images/Sowing_dates_distribution_per_year.png Graphic file (type png)
 <use images/Sowing_dates_distribution_per_year.png>
 Package pdftex.def Info: images/Sowing_dates_distribution_per_year.png  used on
- input line 256.
+ input line 270.
 (pdftex.def)             Requested size: 216.83229pt x 226.86577pt.
 
-Overfull \hbox (17.663pt too wide) in paragraph at lines 256--256
+Overfull \hbox (17.663pt too wide) in paragraph at lines 270--270
 [][]  
  []
 
 
-Overfull \vbox (2.57172pt too high) detected at line 256
+Overfull \vbox (2.57172pt too high) detected at line 270
  []
 
-[6
+[8
 
- <./images/Sowing_dates_distribution_per_year.png>] [7
+ <./images/Sowing_dates_distribution_per_year.png>]
+<images/1988Break.pdf, id=95, 498.16112pt x 389.9255pt>
+File: images/1988Break.pdf Graphic file (type pdf)
+<use images/1988Break.pdf>
+Package pdftex.def Info: images/1988Break.pdf  used on input line 281.
+(pdftex.def)             Requested size: 289.8382pt x 226.86577pt.
+
+Overfull \hbox (11.00241pt too wide) in paragraph at lines 281--281
+ [][]
+ []
+
+
+Overfull \vbox (2.57172pt too high) detected at line 281
+ []
+
+[9
+
+ <./images/1988Break.pdf>] [10
+
+] [11
 
 ]
-<images/Period.png, id=87, 1541.2782pt x 986.2446pt>
+<images/Period.png, id=157, 1541.2782pt x 986.2446pt>
 File: images/Period.png Graphic file (type png)
 <use images/Period.png>
-Package pdftex.def Info: images/Period.png  used on input line 269.
+Package pdftex.def Info: images/Period.png  used on input line 316.
 (pdftex.def)             Requested size: 358.50229pt x 229.38979pt.
- [8
+ [12
 
  <./images/Period.png
 
@@ -1909,215 +1944,215 @@ ight cause out of memory (use non-interlaced PNG to fix this)
 >]
 File: images/Period.png Graphic file (type png)
 <use images/Period.png>
-Package pdftex.def Info: images/Period.png  used on input line 269.
+Package pdftex.def Info: images/Period.png  used on input line 316.
 (pdftex.def)             Requested size: 358.50229pt x 229.38979pt.
- [9
+ [13
 
 ]
-<images/MaizGermany.png, id=101, 1388.5476pt x 1561.032pt>
+<images/MaizGermany.png, id=171, 1388.5476pt x 1561.032pt>
 File: images/MaizGermany.png Graphic file (type png)
 <use images/MaizGermany.png>
-Package pdftex.def Info: images/MaizGermany.png  used on input line 376.
+Package pdftex.def Info: images/MaizGermany.png  used on input line 423.
 (pdftex.def)             Requested size: 179.3734pt x 201.6606pt.
 
-Underfull \hbox (badness 7777) in paragraph at lines 376--376
+Underfull \hbox (badness 7777) in paragraph at lines 423--423
  \OT1/cmss/m/n/10.95 Alemania tendr^^Sa un in-cre-mento en 
  []
 
-[10
+[14
 
  <./images/MaizGermany.png
 
 pdfTeX warning: pdflatex.exe (file ./images/MaizGermany.png): large interlaced 
 PNG might cause out of memory (use non-interlaced PNG to fix this)
->] [11
-
-] [12
-
-] [13
-
-] [14
-
-] [15
+>] [15
 
 ] [16
 
+] [17
+
+] [18
+
+] [19
+
+] [20
+
 ]
-<images/Mapa_final.png, id=139, 431.6928pt x 564.9105pt>
+<images/Mapa_final.png, id=209, 431.6928pt x 564.9105pt>
 File: images/Mapa_final.png Graphic file (type png)
 <use images/Mapa_final.png>
-Package pdftex.def Info: images/Mapa_final.png  used on input line 422.
+Package pdftex.def Info: images/Mapa_final.png  used on input line 469.
 (pdftex.def)             Requested size: 154.10504pt x 201.6606pt.
- [17
+ [21
 
  <./images/Mapa_final.png>]
 File: images/Mapa_final.png Graphic file (type png)
 <use images/Mapa_final.png>
-Package pdftex.def Info: images/Mapa_final.png  used on input line 444.
+Package pdftex.def Info: images/Mapa_final.png  used on input line 491.
 (pdftex.def)             Requested size: 154.10504pt x 201.6606pt.
- [18
+ [22
 
 ]
 LaTeX Font Info:    Font shape `OT1/cmss/b/n' in size <10.95> not available
-(Font)              Font shape `OT1/cmss/bx/n' tried instead on input line 542.
+(Font)              Font shape `OT1/cmss/bx/n' tried instead on input line 589.
 
 LaTeX Font Info:    Font shape `OT1/cmss/b/n' in size <8> not available
-(Font)              Font shape `OT1/cmss/bx/n' tried instead on input line 542.
+(Font)              Font shape `OT1/cmss/bx/n' tried instead on input line 589.
 
 LaTeX Font Info:    Font shape `OT1/cmss/b/n' in size <6> not available
-(Font)              Font shape `OT1/cmss/bx/n' tried instead on input line 542.
+(Font)              Font shape `OT1/cmss/bx/n' tried instead on input line 589.
 
 LaTeX Font Info:    Font shape `OT1/cmss/b/n' in size <14.4> not available
-(Font)              Font shape `OT1/cmss/bx/n' tried instead on input line 542.
+(Font)              Font shape `OT1/cmss/bx/n' tried instead on input line 589.
 
 LaTeX Font Info:    Font shape `OT1/cmss/b/n' in size <10> not available
-(Font)              Font shape `OT1/cmss/bx/n' tried instead on input line 542.
+(Font)              Font shape `OT1/cmss/bx/n' tried instead on input line 589.
 
 LaTeX Font Info:    Font shape `OT1/cmss/b/n' in size <7> not available
-(Font)              Font shape `OT1/cmss/bx/n' tried instead on input line 542.
+(Font)              Font shape `OT1/cmss/bx/n' tried instead on input line 589.
 
- [19
+ [23
 
 ]
 LaTeX Font Info:    Font shape `OT1/cmss/b/n' in size <5> not available
-(Font)              Font shape `OT1/cmss/bx/n' tried instead on input line 542.
+(Font)              Font shape `OT1/cmss/bx/n' tried instead on input line 589.
 
 
-[20
+[24
 
 ]
 LaTeX Font Info:    Font shape `OT1/cmss/b/n' in size <12> not available
-(Font)              Font shape `OT1/cmss/bx/n' tried instead on input line 612.
+(Font)              Font shape `OT1/cmss/bx/n' tried instead on input line 659.
 
 
-Overfull \vbox (4.47417pt too high) detected at line 612
+Overfull \vbox (4.47417pt too high) detected at line 659
  []
 
-[21
+[25
 
 ]
-Overfull \hbox (13.31139pt too wide) detected at line 946
+Overfull \hbox (13.31139pt too wide) detected at line 993
 []\OT1/cmss/m/n/10.95 (\OML/cmm/m/it/10.95 ^^\[] > \OT1/mathkerncmss/m/sl/10.95
  n[]\OT1/cmss/m/n/10.95 ) := [] \OMS/cmsy/m/n/10.95 ^^U \OML/cmm/m/it/10.95 ^^P
 []:
  []
 
-[22
+[26
 
 ]
-<images/[Brandenburg][Euclidean]Transition_graph.png, id=182, 642.9621pt x 643.
+<images/[Brandenburg][Euclidean]Transition_graph.png, id=250, 642.9621pt x 643.
 203pt>
 File: images/[Brandenburg][Euclidean]Transition_graph.png Graphic file (type pn
 g)
 <use images/[Brandenburg][Euclidean]Transition_graph.png>
 Package pdftex.def Info: images/[Brandenburg][Euclidean]Transition_graph.png  u
-sed on input line 971.
+sed on input line 1018.
 (pdftex.def)             Requested size: 127.47125pt x 127.51947pt.
-<images/[Saxony][Euclidean]Transition_graph.png, id=183, 642.9621pt x 643.203pt
+<images/[Saxony][Euclidean]Transition_graph.png, id=251, 642.9621pt x 643.203pt
 >
 File: images/[Saxony][Euclidean]Transition_graph.png Graphic file (type png)
 <use images/[Saxony][Euclidean]Transition_graph.png>
 Package pdftex.def Info: images/[Saxony][Euclidean]Transition_graph.png  used o
-n input line 971.
+n input line 1018.
 (pdftex.def)             Requested size: 127.47125pt x 127.51947pt.
-<images/[Bavaria][Euclidean]Transition_graph.png, id=184, 642.9621pt x 643.203p
+<images/[Bavaria][Euclidean]Transition_graph.png, id=252, 642.9621pt x 643.203p
 t>
 File: images/[Bavaria][Euclidean]Transition_graph.png Graphic file (type png)
 <use images/[Bavaria][Euclidean]Transition_graph.png>
 Package pdftex.def Info: images/[Bavaria][Euclidean]Transition_graph.png  used 
-on input line 971.
+on input line 1018.
 (pdftex.def)             Requested size: 127.47125pt x 127.51947pt.
-<images/Transition_probability.png, id=185, 61.1886pt x 339.1872pt>
+<images/Transition_probability.png, id=253, 61.1886pt x 339.1872pt>
 File: images/Transition_probability.png Graphic file (type png)
 <use images/Transition_probability.png>
 Package pdftex.def Info: images/Transition_probability.png  used on input line 
-971.
+1018.
 (pdftex.def)             Requested size: 29.55878pt x 163.84708pt.
- [23
+ [27
 
  <./images/[Brandenburg][Euclidean]Transition_graph.png> <./images/[Saxony][Euc
 lidean]Transition_graph.png> <./images/[Bavaria][Euclidean]Transition_graph.png
 > <./images/Transition_probability.png>]
-<images/[Brandenburg][Manhattan]Transition_graph.png, id=195, 642.9621pt x 643.
+<images/[Brandenburg][Manhattan]Transition_graph.png, id=263, 642.9621pt x 643.
 203pt>
 File: images/[Brandenburg][Manhattan]Transition_graph.png Graphic file (type pn
 g)
 <use images/[Brandenburg][Manhattan]Transition_graph.png>
 Package pdftex.def Info: images/[Brandenburg][Manhattan]Transition_graph.png  u
-sed on input line 997.
+sed on input line 1044.
 (pdftex.def)             Requested size: 127.47125pt x 127.51947pt.
-<images/[Saxony][Manhattan]Transition_graph.png, id=196, 642.9621pt x 643.203pt
+<images/[Saxony][Manhattan]Transition_graph.png, id=264, 642.9621pt x 643.203pt
 >
 File: images/[Saxony][Manhattan]Transition_graph.png Graphic file (type png)
 <use images/[Saxony][Manhattan]Transition_graph.png>
 Package pdftex.def Info: images/[Saxony][Manhattan]Transition_graph.png  used o
-n input line 997.
+n input line 1044.
 (pdftex.def)             Requested size: 127.47125pt x 127.51947pt.
-<images/[Bavaria][Manhattan]Transition_graph.png, id=197, 642.9621pt x 643.203p
+<images/[Bavaria][Manhattan]Transition_graph.png, id=265, 642.9621pt x 643.203p
 t>
 File: images/[Bavaria][Manhattan]Transition_graph.png Graphic file (type png)
 <use images/[Bavaria][Manhattan]Transition_graph.png>
 Package pdftex.def Info: images/[Bavaria][Manhattan]Transition_graph.png  used 
-on input line 997.
+on input line 1044.
 (pdftex.def)             Requested size: 127.47125pt x 127.51947pt.
 File: images/Transition_probability.png Graphic file (type png)
 <use images/Transition_probability.png>
 Package pdftex.def Info: images/Transition_probability.png  used on input line 
-997.
+1044.
 (pdftex.def)             Requested size: 29.55878pt x 163.84708pt.
- [24
+ [28
 
  <./images/[Brandenburg][Manhattan]Transition_graph.png> <./images/[Saxony][Man
 hattan]Transition_graph.png> <./images/[Bavaria][Manhattan]Transition_graph.png
 >]
-<images/[Brandenburg][Circular][Euclidean]Sowing_windows.png, id=206, 650.43pt 
+<images/[Brandenburg][Circular][Euclidean]Sowing_windows.png, id=274, 650.43pt 
 x 650.43pt>
 File: images/[Brandenburg][Circular][Euclidean]Sowing_windows.png Graphic file 
 (type png)
 <use images/[Brandenburg][Circular][Euclidean]Sowing_windows.png>
 Package pdftex.def Info: images/[Brandenburg][Circular][Euclidean]Sowing_window
-s.png  used on input line 1016.
+s.png  used on input line 1063.
 (pdftex.def)             Requested size: 196.9366pt x 196.9368pt.
 
-Overfull \hbox (5.73578pt too wide) in paragraph at lines 1016--1016
+Overfull \hbox (5.73578pt too wide) in paragraph at lines 1063--1063
  [][] 
  []
 
-<images/[Brandenburg][Circular][Manhattan]Sowing_windows.png, id=207, 650.43pt 
+<images/[Brandenburg][Circular][Manhattan]Sowing_windows.png, id=275, 650.43pt 
 x 650.43pt>
 File: images/[Brandenburg][Circular][Manhattan]Sowing_windows.png Graphic file 
 (type png)
 <use images/[Brandenburg][Circular][Manhattan]Sowing_windows.png>
 Package pdftex.def Info: images/[Brandenburg][Circular][Manhattan]Sowing_window
-s.png  used on input line 1016.
+s.png  used on input line 1063.
 (pdftex.def)             Requested size: 196.9366pt x 196.9368pt.
-<images/Sowing suitability.png, id=208, 46.9755pt x 339.669pt>
+<images/Sowing suitability.png, id=276, 46.9755pt x 339.669pt>
 File: images/Sowing suitability.png Graphic file (type png)
 <use images/Sowing suitability.png>
-Package pdftex.def Info: images/Sowing suitability.png  used on input line 1016
+Package pdftex.def Info: images/Sowing suitability.png  used on input line 1063
 .
 (pdftex.def)             Requested size: 22.65979pt x 163.84708pt.
-[25
+[29
 
  <./images/[Brandenburg][Circular][Euclidean]Sowing_windows.png> <./images/[Bra
 ndenburg][Circular][Manhattan]Sowing_windows.png> <./images/Sowing suitability.
 png>]
-<images/CIs.png, id=218, 650.43pt x 340.3917pt>
+<images/CIs.png, id=285, 650.43pt x 340.3917pt>
 File: images/CIs.png Graphic file (type png)
 <use images/CIs.png>
-Package pdftex.def Info: images/CIs.png  used on input line 1022.
+Package pdftex.def Info: images/CIs.png  used on input line 1069.
 (pdftex.def)             Requested size: 398.3386pt x 208.46965pt.
- [26
+ [30
 
  <./images/CIs.png>]
 File: images/[Brandenburg][Circular][Euclidean]Sowing_windows.png Graphic file 
 (type png)
 <use images/[Brandenburg][Circular][Euclidean]Sowing_windows.png>
 Package pdftex.def Info: images/[Brandenburg][Circular][Euclidean]Sowing_window
-s.png  used on input line 1044.
+s.png  used on input line 1091.
 (pdftex.def)             Requested size: 196.9366pt x 196.9368pt.
 
-Overfull \hbox (5.73578pt too wide) in paragraph at lines 1044--1044
+Overfull \hbox (5.73578pt too wide) in paragraph at lines 1091--1091
  [][] 
  []
 
@@ -2125,79 +2160,79 @@ File: images/[Brandenburg][Circular][Manhattan]Sowing_windows.png Graphic file
 (type png)
 <use images/[Brandenburg][Circular][Manhattan]Sowing_windows.png>
 Package pdftex.def Info: images/[Brandenburg][Circular][Manhattan]Sowing_window
-s.png  used on input line 1044.
+s.png  used on input line 1091.
 (pdftex.def)             Requested size: 196.9366pt x 196.9368pt.
 File: images/Sowing suitability.png Graphic file (type png)
 <use images/Sowing suitability.png>
-Package pdftex.def Info: images/Sowing suitability.png  used on input line 1044
+Package pdftex.def Info: images/Sowing suitability.png  used on input line 1091
 .
 (pdftex.def)             Requested size: 22.65979pt x 163.84708pt.
-[27
+[31
 
 ]
-<images/[Saxony][Circular][Euclidean]Sowing_windows.png, id=230, 650.43pt x 650
+<images/[Saxony][Circular][Euclidean]Sowing_windows.png, id=298, 650.43pt x 650
 .43pt>
 File: images/[Saxony][Circular][Euclidean]Sowing_windows.png Graphic file (type
  png)
 <use images/[Saxony][Circular][Euclidean]Sowing_windows.png>
 Package pdftex.def Info: images/[Saxony][Circular][Euclidean]Sowing_windows.png
-  used on input line 1063.
+  used on input line 1110.
 (pdftex.def)             Requested size: 191.20082pt x 191.2003pt.
-<images/[Saxony][Circular][Manhattan]Sowing_windows.png, id=231, 650.43pt x 650
+<images/[Saxony][Circular][Manhattan]Sowing_windows.png, id=299, 650.43pt x 650
 .43pt>
 File: images/[Saxony][Circular][Manhattan]Sowing_windows.png Graphic file (type
  png)
 <use images/[Saxony][Circular][Manhattan]Sowing_windows.png>
 Package pdftex.def Info: images/[Saxony][Circular][Manhattan]Sowing_windows.png
-  used on input line 1063.
+  used on input line 1110.
 (pdftex.def)             Requested size: 191.20082pt x 191.2003pt.
 File: images/Sowing suitability.png Graphic file (type png)
 <use images/Sowing suitability.png>
-Package pdftex.def Info: images/Sowing suitability.png  used on input line 1063
+Package pdftex.def Info: images/Sowing suitability.png  used on input line 1110
 .
 (pdftex.def)             Requested size: 22.65979pt x 163.84708pt.
- [28
+ [32
 
  <./images/[Saxony][Circular][Euclidean]Sowing_windows.png> <./images/[Saxony][
 Circular][Manhattan]Sowing_windows.png>]
-<images/[Bavaria][Circular][Euclidean]Sowing_windows.png, id=239, 650.43pt x 65
+<images/[Bavaria][Circular][Euclidean]Sowing_windows.png, id=307, 650.43pt x 65
 0.43pt>
 File: images/[Bavaria][Circular][Euclidean]Sowing_windows.png Graphic file (typ
 e png)
 <use images/[Bavaria][Circular][Euclidean]Sowing_windows.png>
 Package pdftex.def Info: images/[Bavaria][Circular][Euclidean]Sowing_windows.pn
-g  used on input line 1082.
+g  used on input line 1129.
 (pdftex.def)             Requested size: 191.20082pt x 191.2003pt.
-<images/[Bavaria][Circular][Manhattan]Sowing_windows.png, id=240, 650.43pt x 65
+<images/[Bavaria][Circular][Manhattan]Sowing_windows.png, id=308, 650.43pt x 65
 0.43pt>
 File: images/[Bavaria][Circular][Manhattan]Sowing_windows.png Graphic file (typ
 e png)
 <use images/[Bavaria][Circular][Manhattan]Sowing_windows.png>
 Package pdftex.def Info: images/[Bavaria][Circular][Manhattan]Sowing_windows.pn
-g  used on input line 1082.
+g  used on input line 1129.
 (pdftex.def)             Requested size: 191.20082pt x 191.2003pt.
 File: images/Sowing suitability.png Graphic file (type png)
 <use images/Sowing suitability.png>
-Package pdftex.def Info: images/Sowing suitability.png  used on input line 1082
+Package pdftex.def Info: images/Sowing suitability.png  used on input line 1129
 .
 (pdftex.def)             Requested size: 22.65979pt x 163.84708pt.
- [29
+ [33
 
  <./images/[Bavaria][Circular][Euclidean]Sowing_windows.png> <./images/[Bavaria
 ][Circular][Manhattan]Sowing_windows.png>]
-Overfull \hbox (5.25096pt too wide) in paragraph at lines 1130--1130
+Overfull \hbox (5.25096pt too wide) in paragraph at lines 1177--1177
  [] 
  []
 
-[30
+[34
 
 ]
-<images/Jaccard index.png, id=254, 1760.4972pt x 572.8602pt>
+<images/Jaccard index.png, id=322, 1760.4972pt x 572.8602pt>
 File: images/Jaccard index.png Graphic file (type png)
 <use images/Jaccard index.png>
-Package pdftex.def Info: images/Jaccard index.png  used on input line 1137.
+Package pdftex.def Info: images/Jaccard index.png  used on input line 1184.
 (pdftex.def)             Requested size: 398.3386pt x 129.6135pt.
- [31
+ [35
 
  <./images/Jaccard index.png
 
@@ -2206,274 +2241,295 @@ d PNG might cause out of memory (use non-interlaced PNG to fix this)
 >]
 File: images/Jaccard index.png Graphic file (type png)
 <use images/Jaccard index.png>
-Package pdftex.def Info: images/Jaccard index.png  used on input line 1144.
+Package pdftex.def Info: images/Jaccard index.png  used on input line 1191.
 (pdftex.def)             Requested size: 398.3386pt x 129.6135pt.
- [32
+ [36
 
 ]
-<images/[Brandenburg][Visual]Sowing_windows.png, id=267, 738.5994pt x 351.9549p
+<images/[Brandenburg][Visual]Sowing_windows.png, id=334, 738.5994pt x 351.9549p
 t>
 File: images/[Brandenburg][Visual]Sowing_windows.png Graphic file (type png)
 <use images/[Brandenburg][Visual]Sowing_windows.png>
 Package pdftex.def Info: images/[Brandenburg][Visual]Sowing_windows.png  used o
-n input line 1150.
+n input line 1197.
 (pdftex.def)             Requested size: 398.3386pt x 189.81114pt.
- [33
+ [37
 
  <./images/[Brandenburg][Visual]Sowing_windows.png>]
-<images/[NorthSaxony][Visual]Sowing_windows.png, id=274, 738.5994pt x 351.9549p
+<images/[NorthSaxony][Visual]Sowing_windows.png, id=342, 738.5994pt x 351.9549p
 t>
 File: images/[NorthSaxony][Visual]Sowing_windows.png Graphic file (type png)
 <use images/[NorthSaxony][Visual]Sowing_windows.png>
 Package pdftex.def Info: images/[NorthSaxony][Visual]Sowing_windows.png  used o
-n input line 1156.
+n input line 1203.
 (pdftex.def)             Requested size: 398.3386pt x 189.81114pt.
- [34
+ [38
 
  <./images/[NorthSaxony][Visual]Sowing_windows.png>]
-<images/[SouthSaxony][Visual]Sowing_windows.png, id=281, 738.5994pt x 351.9549p
+<images/[SouthSaxony][Visual]Sowing_windows.png, id=349, 738.5994pt x 351.9549p
 t>
 File: images/[SouthSaxony][Visual]Sowing_windows.png Graphic file (type png)
 <use images/[SouthSaxony][Visual]Sowing_windows.png>
 Package pdftex.def Info: images/[SouthSaxony][Visual]Sowing_windows.png  used o
-n input line 1162.
+n input line 1209.
 (pdftex.def)             Requested size: 398.3386pt x 189.81114pt.
- [35
+ [39
 
  <./images/[SouthSaxony][Visual]Sowing_windows.png>]
-<images/[Bavaria][Visual]Sowing_windows.png, id=288, 738.5994pt x 351.9549pt>
+<images/[Bavaria][Visual]Sowing_windows.png, id=356, 738.5994pt x 351.9549pt>
 File: images/[Bavaria][Visual]Sowing_windows.png Graphic file (type png)
 <use images/[Bavaria][Visual]Sowing_windows.png>
 Package pdftex.def Info: images/[Bavaria][Visual]Sowing_windows.png  used on in
-put line 1168.
+put line 1215.
 (pdftex.def)             Requested size: 398.3386pt x 189.81114pt.
- [36
+ [40
 
  <./images/[Bavaria][Visual]Sowing_windows.png>]
-<images/[Brandenburg][Euclidean][Raw]average_temperature.png, id=295, 1148.6112
+<images/[Brandenburg][Euclidean][Raw]average_temperature.png, id=363, 1148.6112
 pt x 497.9403pt>
 File: images/[Brandenburg][Euclidean][Raw]average_temperature.png Graphic file 
 (type png)
 <use images/[Brandenburg][Euclidean][Raw]average_temperature.png>
 Package pdftex.def Info: images/[Brandenburg][Euclidean][Raw]average_temperatur
-e.png  used on input line 1174.
+e.png  used on input line 1221.
 (pdftex.def)             Requested size: 398.3386pt x 172.68614pt.
- [37
+ [41
 
  <./images/[Brandenburg][Euclidean][Raw]average_temperature.png>]
-<images/[Brandenburg][Euclidean][Raw]Aggregated_average_temperature.png, id=303
+<images/[Brandenburg][Euclidean][Raw]Aggregated_average_temperature.png, id=370
 , 497.9403pt x 496.0131pt>
 File: images/[Brandenburg][Euclidean][Raw]Aggregated_average_temperature.png Gr
 aphic file (type png)
 <use images/[Brandenburg][Euclidean][Raw]Aggregated_average_temperature.png>
 Package pdftex.def Info: images/[Brandenburg][Euclidean][Raw]Aggregated_average
-_temperature.png  used on input line 1180.
+_temperature.png  used on input line 1227.
 (pdftex.def)             Requested size: 202.4473pt x 201.6606pt.
- [38
+ [42
 
  <./images/[Brandenburg][Euclidean][Raw]Aggregated_average_temperature.png>]
-<images/[Brandenburg][Euclidean][Raw]soil_moisture_0-10cm.png, id=310, 1148.611
-2pt x 497.9403pt>
-File: images/[Brandenburg][Euclidean][Raw]soil_moisture_0-10cm.png Graphic file
- (type png)
-<use images/[Brandenburg][Euclidean][Raw]soil_moisture_0-10cm.png>
-Package pdftex.def Info: images/[Brandenburg][Euclidean][Raw]soil_moisture_0-10
-cm.png  used on input line 1186.
-(pdftex.def)             Requested size: 398.3386pt x 172.68614pt.
- [39
-
- <./images/[Brandenburg][Euclidean][Raw]soil_moisture_0-10cm.png>]
-<images/[Brandenburg][Euclidean][Raw]Aggregated_soil_moisture_0-10cm.png, id=31
-7, 497.9403pt x 495.5313pt>
-File: images/[Brandenburg][Euclidean][Raw]Aggregated_soil_moisture_0-10cm.png G
-raphic file (type png)
-<use images/[Brandenburg][Euclidean][Raw]Aggregated_soil_moisture_0-10cm.png>
-Package pdftex.def Info: images/[Brandenburg][Euclidean][Raw]Aggregated_soil_mo
-isture_0-10cm.png  used on input line 1193.
-(pdftex.def)             Requested size: 202.64485pt x 201.6606pt.
- [40
-
- <./images/[Brandenburg][Euclidean][Raw]Aggregated_soil_moisture_0-10cm.png>]
-<images/Poster1.png, id=324, 443.8035pt x 329.814pt>
-File: images/Poster1.png Graphic file (type png)
-<use images/Poster1.png>
-Package pdftex.def Info: images/Poster1.png  used on input line 1207.
-(pdftex.def)             Requested size: 191.20082pt x 142.089pt.
-<images/Poster2.png, id=325, 443.8035pt x 288.7515pt>
-File: images/Poster2.png Graphic file (type png)
-<use images/Poster2.png>
-Package pdftex.def Info: images/Poster2.png  used on input line 1207.
-(pdftex.def)             Requested size: 191.20082pt x 124.39864pt.
- [41
-
- <./images/Poster1.png> <./images/Poster2.png>]
-Overfull \hbox (5.0373pt too wide) in paragraph at lines 1232--1232
- [] 
- []
-
-[42
-
-] (Slides.bbl) [43
-
- <C:/Users/amigo/AppData/Local/Programs/MiKTeX/tex/latex/beamer/beamericonartic
-le.pdf>] [44
-
-
-] [45
-
-
-] [46
-
-
-] [47
-
-]
-<images/[Brandenburg][Euclidean][Raw]relative_humidity.png, id=401, 1148.6112pt
- x 497.9403pt>
-File: images/[Brandenburg][Euclidean][Raw]relative_humidity.png Graphic file (t
-ype png)
-<use images/[Brandenburg][Euclidean][Raw]relative_humidity.png>
-Package pdftex.def Info: images/[Brandenburg][Euclidean][Raw]relative_humidity.
-png  used on input line 1257.
-(pdftex.def)             Requested size: 398.3386pt x 172.68614pt.
- [48
-
- <./images/[Brandenburg][Euclidean][Raw]relative_humidity.png>]
-<images/[Brandenburg][Euclidean][Raw]Aggregated_relative_humidity.png, id=408, 
+<images/[Brandenburg][Euclidean][Raw]Aggregated_relative_humidity.png, id=377, 
 497.9403pt x 496.0131pt>
 File: images/[Brandenburg][Euclidean][Raw]Aggregated_relative_humidity.png Grap
 hic file (type png)
 <use images/[Brandenburg][Euclidean][Raw]Aggregated_relative_humidity.png>
 Package pdftex.def Info: images/[Brandenburg][Euclidean][Raw]Aggregated_relativ
-e_humidity.png  used on input line 1263.
-(pdftex.def)             Requested size: 202.4473pt x 201.6606pt.
- [49
+e_humidity.png  used on input line 1243.
+(pdftex.def)             Requested size: 191.20082pt x 190.45476pt.
+<images/[Brandenburg][Euclidean][Raw]Aggregated_soil_temperature_5cm.png, id=37
+8, 497.9403pt x 496.0131pt>
+File: images/[Brandenburg][Euclidean][Raw]Aggregated_soil_temperature_5cm.png G
+raphic file (type png)
+<use images/[Brandenburg][Euclidean][Raw]Aggregated_soil_temperature_5cm.png>
+Package pdftex.def Info: images/[Brandenburg][Euclidean][Raw]Aggregated_soil_te
+mperature_5cm.png  used on input line 1243.
+(pdftex.def)             Requested size: 191.20082pt x 190.45476pt.
+ [43
 
- <./images/[Brandenburg][Euclidean][Raw]Aggregated_relative_humidity.png>]
-<images/[Brandenburg][Euclidean][Raw]soil_temperature_5cm.png, id=416, 1148.611
+ <./images/[Brandenburg][Euclidean][Raw]Aggregated_relative_humidity.png> <./im
+ages/[Brandenburg][Euclidean][Raw]Aggregated_soil_temperature_5cm.png>]
+<images/[Brandenburg][Euclidean][Raw]soil_moisture_0-10cm.png, id=387, 1148.611
+2pt x 497.9403pt>
+File: images/[Brandenburg][Euclidean][Raw]soil_moisture_0-10cm.png Graphic file
+ (type png)
+<use images/[Brandenburg][Euclidean][Raw]soil_moisture_0-10cm.png>
+Package pdftex.def Info: images/[Brandenburg][Euclidean][Raw]soil_moisture_0-10
+cm.png  used on input line 1249.
+(pdftex.def)             Requested size: 398.3386pt x 172.68614pt.
+ [44
+
+ <./images/[Brandenburg][Euclidean][Raw]soil_moisture_0-10cm.png>]
+<images/[Brandenburg][Euclidean][Raw]Aggregated_soil_moisture_0-10cm.png, id=39
+4, 497.9403pt x 495.5313pt>
+File: images/[Brandenburg][Euclidean][Raw]Aggregated_soil_moisture_0-10cm.png G
+raphic file (type png)
+<use images/[Brandenburg][Euclidean][Raw]Aggregated_soil_moisture_0-10cm.png>
+Package pdftex.def Info: images/[Brandenburg][Euclidean][Raw]Aggregated_soil_mo
+isture_0-10cm.png  used on input line 1256.
+(pdftex.def)             Requested size: 202.64485pt x 201.6606pt.
+ [45
+
+ <./images/[Brandenburg][Euclidean][Raw]Aggregated_soil_moisture_0-10cm.png>]
+<images/Poster1.png, id=401, 443.8035pt x 329.814pt>
+File: images/Poster1.png Graphic file (type png)
+<use images/Poster1.png>
+Package pdftex.def Info: images/Poster1.png  used on input line 1270.
+(pdftex.def)             Requested size: 191.20082pt x 142.089pt.
+<images/Poster2.png, id=402, 443.8035pt x 288.7515pt>
+File: images/Poster2.png Graphic file (type png)
+<use images/Poster2.png>
+Package pdftex.def Info: images/Poster2.png  used on input line 1270.
+(pdftex.def)             Requested size: 191.20082pt x 124.39864pt.
+ [46
+
+ <./images/Poster1.png> <./images/Poster2.png>] [47
+
+] [48
+
+] [49
+
+]
+Overfull \hbox (5.0373pt too wide) in paragraph at lines 1306--1306
+ [] 
+ []
+
+[50
+
+] (Slides.bbl) [51
+
+ <C:/Users/amigo/AppData/Local/Programs/MiKTeX/tex/latex/beamer/beamericonartic
+le.pdf>] [52
+
+
+] [53
+
+
+] [54
+
+
+] [55
+
+]
+<images/[Brandenburg][Euclidean][Raw]relative_humidity.png, id=493, 1148.6112pt
+ x 497.9403pt>
+File: images/[Brandenburg][Euclidean][Raw]relative_humidity.png Graphic file (t
+ype png)
+<use images/[Brandenburg][Euclidean][Raw]relative_humidity.png>
+Package pdftex.def Info: images/[Brandenburg][Euclidean][Raw]relative_humidity.
+png  used on input line 1331.
+(pdftex.def)             Requested size: 398.3386pt x 172.68614pt.
+ [56
+
+ <./images/[Brandenburg][Euclidean][Raw]relative_humidity.png>]
+File: images/[Brandenburg][Euclidean][Raw]Aggregated_relative_humidity.png Grap
+hic file (type png)
+<use images/[Brandenburg][Euclidean][Raw]Aggregated_relative_humidity.png>
+Package pdftex.def Info: images/[Brandenburg][Euclidean][Raw]Aggregated_relativ
+e_humidity.png  used on input line 1337.
+(pdftex.def)             Requested size: 202.4473pt x 201.6606pt.
+ [57
+
+]
+<images/[Brandenburg][Euclidean][Raw]soil_temperature_5cm.png, id=505, 1148.611
 2pt x 497.9403pt>
 File: images/[Brandenburg][Euclidean][Raw]soil_temperature_5cm.png Graphic file
  (type png)
 <use images/[Brandenburg][Euclidean][Raw]soil_temperature_5cm.png>
 Package pdftex.def Info: images/[Brandenburg][Euclidean][Raw]soil_temperature_5
-cm.png  used on input line 1270.
+cm.png  used on input line 1344.
 (pdftex.def)             Requested size: 398.3386pt x 172.68614pt.
- [50
+ [58
 
  <./images/[Brandenburg][Euclidean][Raw]soil_temperature_5cm.png>]
-<images/[Brandenburg][Euclidean][Raw]Aggregated_soil_temperature_5cm.png, id=42
-3, 497.9403pt x 496.0131pt>
 File: images/[Brandenburg][Euclidean][Raw]Aggregated_soil_temperature_5cm.png G
 raphic file (type png)
 <use images/[Brandenburg][Euclidean][Raw]Aggregated_soil_temperature_5cm.png>
 Package pdftex.def Info: images/[Brandenburg][Euclidean][Raw]Aggregated_soil_te
-mperature_5cm.png  used on input line 1276.
+mperature_5cm.png  used on input line 1350.
 (pdftex.def)             Requested size: 202.4473pt x 201.6606pt.
- [51
+ [59
 
- <./images/[Brandenburg][Euclidean][Raw]Aggregated_soil_temperature_5cm.png>]
-<images/Sowing_dates_Distributions_VS_Crop_calendar-eps-converted-to.pdf, id=43
-0, 509.905pt x 636.3775pt>
+]
+<images/Sowing_dates_Distributions_VS_Crop_calendar-eps-converted-to.pdf, id=51
+7, 509.905pt x 636.3775pt>
 File: images/Sowing_dates_Distributions_VS_Crop_calendar-eps-converted-to.pdf G
 raphic file (type pdf)
 <use images/Sowing_dates_Distributions_VS_Crop_calendar-eps-converted-to.pdf>
 Package pdftex.def Info: images/Sowing_dates_Distributions_VS_Crop_calendar-eps
--converted-to.pdf  used on input line 1296.
+-converted-to.pdf  used on input line 1370.
 (pdftex.def)             Requested size: 181.77614pt x 226.86577pt.
 
-Overfull \vbox (2.57172pt too high) detected at line 1296
+Overfull \vbox (2.57172pt too high) detected at line 1370
  []
 
-[52
+[60
 
  <./images/Sowing_dates_Distributions_VS_Crop_calendar-eps-converted-to.pdf>]
-<images/1951_VS_2015_Sowing_dates_Distributions.pdf, id=480, 454.77898pt x 370.
+<images/1951_VS_2015_Sowing_dates_Distributions.pdf, id=567, 454.77898pt x 370.
 60332pt>
 File: images/1951_VS_2015_Sowing_dates_Distributions.pdf Graphic file (type pdf
 )
 <use images/1951_VS_2015_Sowing_dates_Distributions.pdf>
 Package pdftex.def Info: images/1951_VS_2015_Sowing_dates_Distributions.pdf  us
-ed on input line 1302.
+ed on input line 1376.
 (pdftex.def)             Requested size: 278.40016pt x 226.86577pt.
 
-Overfull \vbox (8.04672pt too high) detected at line 1302
+Overfull \vbox (8.04672pt too high) detected at line 1376
  []
 
-[53
+[61
 
  <./images/1951_VS_2015_Sowing_dates_Distributions.pdf>]
-<images/Historical_significance_matrix.pdf, id=534, 722.7pt x 578.16pt>
+<images/Historical_significance_matrix.pdf, id=622, 722.7pt x 578.16pt>
 File: images/Historical_significance_matrix.pdf Graphic file (type pdf)
 <use images/Historical_significance_matrix.pdf>
 Package pdftex.def Info: images/Historical_significance_matrix.pdf  used on inp
-ut line 1308.
+ut line 1382.
 (pdftex.def)             Requested size: 283.58318pt x 226.86577pt.
 
-Overfull \vbox (8.04672pt too high) detected at line 1308
+Overfull \vbox (8.04672pt too high) detected at line 1382
  []
 
-[54
+[62
 
  <./images/Historical_significance_matrix.pdf>]
-<images/1988Break.pdf, id=587, 498.16112pt x 389.9255pt>
 File: images/1988Break.pdf Graphic file (type pdf)
 <use images/1988Break.pdf>
-Package pdftex.def Info: images/1988Break.pdf  used on input line 1319.
+Package pdftex.def Info: images/1988Break.pdf  used on input line 1393.
 (pdftex.def)             Requested size: 289.8382pt x 226.86577pt.
 
-Overfull \hbox (11.00241pt too wide) in paragraph at lines 1319--1319
+Overfull \hbox (11.00241pt too wide) in paragraph at lines 1393--1393
  [][]
  []
 
 
-Overfull \vbox (2.57172pt too high) detected at line 1319
+Overfull \vbox (2.57172pt too high) detected at line 1393
  []
 
-[55
+[63
 
- <./images/1988Break.pdf>]
-<images/Interannual_trend.pdf, id=633, 390.40857pt x 338.33276pt>
+]
+<images/Interannual_trend.pdf, id=680, 390.40857pt x 338.33276pt>
 File: images/Interannual_trend.pdf Graphic file (type pdf)
 <use images/Interannual_trend.pdf>
-Package pdftex.def Info: images/Interannual_trend.pdf  used on input line 1326.
+Package pdftex.def Info: images/Interannual_trend.pdf  used on input line 1400.
 
 (pdftex.def)             Requested size: 261.78683pt x 226.86577pt.
 
-Overfull \vbox (8.04672pt too high) detected at line 1326
+Overfull \vbox (8.04672pt too high) detected at line 1400
  []
 
-[56
+[64
 
  <./images/Interannual_trend.pdf>]
-<images/Effects of maize varieties.png, id=690, 794.97pt x 722.7pt>
+<images/Effects of maize varieties.png, id=737, 794.97pt x 722.7pt>
 File: images/Effects of maize varieties.png Graphic file (type png)
 <use images/Effects of maize varieties.png>
 Package pdftex.def Info: images/Effects of maize varieties.png  used on input l
-ine 1346.
+ine 1420.
 (pdftex.def)             Requested size: 199.1693pt x 181.06052pt.
-<images/Maize sowing varieties.png, id=691, 689.5148pt x 162.97623pt>
+<images/Maize sowing varieties.png, id=738, 689.5148pt x 162.97623pt>
 File: images/Maize sowing varieties.png Graphic file (type png)
 <use images/Maize sowing varieties.png>
 Package pdftex.def Info: images/Maize sowing varieties.png  used on input line 
-1346.
+1420.
 (pdftex.def)             Requested size: 199.1693pt x 47.07538pt.
- [57
+ [65
 
  <./images/Effects of maize varieties.png> <./images/Maize sowing varieties.png
 >]
-<images/Crop calendar 2018.png, id=699, 546.24075pt x 387.24675pt>
+<images/Crop calendar 2018.png, id=746, 546.24075pt x 387.24675pt>
 File: images/Crop calendar 2018.png Graphic file (type png)
 <use images/Crop calendar 2018.png>
-Package pdftex.def Info: images/Crop calendar 2018.png  used on input line 1357
+Package pdftex.def Info: images/Crop calendar 2018.png  used on input line 1431
 .
 (pdftex.def)             Requested size: 177.78452pt x 126.0374pt.
-<images/Crop calendar 2015.png, id=700, 1079.83424pt x 61.4295pt>
+<images/Crop calendar 2015.png, id=747, 1079.83424pt x 61.4295pt>
 File: images/Crop calendar 2015.png Graphic file (type png)
 <use images/Crop calendar 2015.png>
-Package pdftex.def Info: images/Crop calendar 2015.png  used on input line 1357
+Package pdftex.def Info: images/Crop calendar 2015.png  used on input line 1431
 .
 (pdftex.def)             Requested size: 398.3386pt x 22.66013pt.
- [58
+ [66
 
  <./images/Crop calendar 2018.png> <./images/Crop calendar 2015.png>]
 \tf@nav=\write6
@@ -2494,10 +2550,10 @@ Package rerunfilecheck Info: File `Slides.out' has not changed.
 (rerunfilecheck)             Checksum: B5974FD63C36C807F53838607D941B85;1540.
  ) 
 Here is how much of TeX's memory you used:
- 44323 strings out of 467867
- 1071368 string characters out of 5418334
- 1617129 words of memory out of 5000000
- 72252 multiletter control sequences out of 15000+600000
+ 44367 strings out of 467867
+ 1072108 string characters out of 5418334
+ 1617586 words of memory out of 5000000
+ 72280 multiletter control sequences out of 15000+600000
  652159 words of font info for 126 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  128i,14n,144p,1408b,1368s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -2505,27 +2561,29 @@ Here is how much of TeX's memory you used:
 athx10.pk> <C:\Users\amigo\AppData\Local\MiKTeX\fonts/pk/ljfour/public/wasy/dpi
 657\wasy10.pk><C:/Users/amigo/AppData/Local/Programs/MiKTeX/fonts/type1/public/
 amsfonts/cm/cmcsc10.pfb><C:/Users/amigo/AppData/Local/Programs/MiKTeX/fonts/typ
-e1/public/amsfonts/cm/cmmi10.pfb><C:/Users/amigo/AppData/Local/Programs/MiKTeX/
-fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/amigo/AppData/Local/Program
-s/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/amigo/AppData/Local
-/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss10.pfb><C:/Users/amigo/AppD
-ata/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss12.pfb><C:/Users/a
-migo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss17.pfb><C
-:/Users/amigo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss
-8.pfb><C:/Users/amigo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts
-/cm/cmssbx10.pfb><C:/Users/amigo/AppData/Local/Programs/MiKTeX/fonts/type1/publ
-ic/amsfonts/cm/cmssi10.pfb><C:/Users/amigo/AppData/Local/Programs/MiKTeX/fonts/
-type1/public/amsfonts/cm/cmssi12.pfb><C:/Users/amigo/AppData/Local/Programs/MiK
-TeX/fonts/type1/public/amsfonts/cm/cmssi8.pfb><C:/Users/amigo/AppData/Local/Pro
-grams/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/amigo/AppData/
-Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/amigo/
-AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/User
-s/amigo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt8.pfb>
-<C:/Users/amigo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbo
-ls/msbm10.pfb>
-Output written on Slides.pdf (58 pages, 43094909 bytes).
+e1/public/amsfonts/cm/cmex10.pfb><C:/Users/amigo/AppData/Local/Programs/MiKTeX/
+fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/amigo/AppData/Local/Program
+s/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/amigo/AppData/Loca
+l/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/amigo/AppD
+ata/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/am
+igo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss10.pfb><C:
+/Users/amigo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmss1
+2.pfb><C:/Users/amigo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts
+/cm/cmss17.pfb><C:/Users/amigo/AppData/Local/Programs/MiKTeX/fonts/type1/public
+/amsfonts/cm/cmss8.pfb><C:/Users/amigo/AppData/Local/Programs/MiKTeX/fonts/type
+1/public/amsfonts/cm/cmssbx10.pfb><C:/Users/amigo/AppData/Local/Programs/MiKTeX
+/fonts/type1/public/amsfonts/cm/cmssi10.pfb><C:/Users/amigo/AppData/Local/Progr
+ams/MiKTeX/fonts/type1/public/amsfonts/cm/cmssi12.pfb><C:/Users/amigo/AppData/L
+ocal/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmssi8.pfb><C:/Users/amigo/
+AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Use
+rs/amigo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb
+><C:/Users/amigo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/c
+msy8.pfb><C:/Users/amigo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfo
+nts/cm/cmtt8.pfb><C:/Users/amigo/AppData/Local/Programs/MiKTeX/fonts/type1/publ
+ic/amsfonts/symbols/msbm10.pfb>
+Output written on Slides.pdf (66 pages, 44868525 bytes).
 PDF statistics:
- 825 PDF objects out of 1000 (max. 8388607)
- 143 named destinations out of 1000 (max. 500000)
- 325 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 884 PDF objects out of 1000 (max. 8388607)
+ 159 named destinations out of 1000 (max. 500000)
+ 335 words of extra memory for PDF output out of 10000 (max. 10000000)
 
