@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.19)  4 NOV 2026 10:31
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.19)  11 NOV 2026 15:13
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -924,7 +924,7 @@ Package: titlesec 2025/01/04 v2.17 Sectioning titles
 \titlewidthfirst=\dimen310
 )
 LaTeX Font Info:    Trying to load font information for OT1+ppl on input line 9
-3.
+4.
 
 (C:\Users\amigo\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ot1ppl.fd
 File: ot1ppl.fd 2001/06/04 font definitions for OT1/ppl.
@@ -932,24 +932,24 @@ File: ot1ppl.fd 2001/06/04 font definitions for OT1/ppl.
 (poster.aux)
 \openout1 = `poster.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 93.
-LaTeX Font Info:    ... okay on input line 93.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 94.
+LaTeX Font Info:    ... okay on input line 94.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 94.
+LaTeX Font Info:    ... okay on input line 94.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 94.
+LaTeX Font Info:    ... okay on input line 94.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 94.
+LaTeX Font Info:    ... okay on input line 94.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 94.
+LaTeX Font Info:    ... okay on input line 94.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 94.
+LaTeX Font Info:    ... okay on input line 94.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 94.
+LaTeX Font Info:    ... okay on input line 94.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 94.
+LaTeX Font Info:    ... okay on input line 94.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 94.
+LaTeX Font Info:    ... okay on input line 94.
 
 (C:\Users\amigo\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
 ii
@@ -980,7 +980,7 @@ Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: subfig package v1.3 is loaded.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
-Package hyperref Info: Link coloring OFF on input line 93.
+Package hyperref Info: Link coloring OFF on input line 94.
  (poster.out) (poster.out)
 \@outlinefile=\write4
 \openout4 = `poster.out'.
@@ -988,82 +988,82 @@ Package hyperref Info: Link coloring OFF on input line 93.
 <images/[Map]German_maize.png, id=17, 553.5882pt x 565.1514pt>
 File: images/[Map]German_maize.png Graphic file (type png)
 <use images/[Map]German_maize.png>
-Package pdftex.def Info: images/[Map]German_maize.png  used on input line 129.
+Package pdftex.def Info: images/[Map]German_maize.png  used on input line 128.
 (pdftex.def)             Requested size: 390.2037pt x 398.33858pt.
 <images/[Historical]Sowing_dates.png, id=19, 366.6498pt x 302.8113pt>
 File: images/[Historical]Sowing_dates.png Graphic file (type png)
 <use images/[Historical]Sowing_dates.png>
 Package pdftex.def Info: images/[Historical]Sowing_dates.png  used on input lin
-e 136.
+e 135.
 (pdftex.def)             Requested size: 482.36235pt x 398.33858pt.
 
-Overfull \hbox (10.22778pt too wide) in paragraph at lines 129--137
+Overfull \hbox (10.22778pt too wide) in paragraph at lines 128--136
  [][][][] 
  []
 
 
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 138.
+(caption)                particular \caption on input line 137.
 See the caption package documentation for explanation.
 
 LaTeX Font Info:    Trying to load font information for OT1+phv on input line 1
-38.
+37.
 (C:\Users\amigo\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ot1phv.fd
 File: ot1phv.fd 2020/03/25 scalable font definitions for OT1/phv.
 )
 LaTeX Font Info:    Font shape `OT1/phv/m/n' will be
-(Font)              scaled to size 25.17491pt on input line 138.
+(Font)              scaled to size 25.17491pt on input line 137.
 LaTeX Font Info:    Font shape `OT1/phv/b/n' will be
-(Font)              scaled to size 25.17491pt on input line 138.
-LaTeX Font Info:    Calculating math sizes for size <26.5> on input line 329.
+(Font)              scaled to size 25.17491pt on input line 137.
+LaTeX Font Info:    Calculating math sizes for size <26.5> on input line 328.
 LaTeX Font Info:    Trying to load font information for OML+zplm on input line 
-329.
+328.
 
 (C:\Users\amigo\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\omlzplm.fd
 File: omlzplm.fd 2002/09/08 Fontinst v1.914 font definitions for OML/zplm.
 )
 LaTeX Font Info:    Trying to load font information for OMS+zplm on input line 
-329.
+328.
 
 (C:\Users\amigo\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\omszplm.fd
 File: omszplm.fd 2002/09/08 Fontinst v1.914 font definitions for OMS/zplm.
 )
 LaTeX Font Info:    Trying to load font information for OMX+zplm on input line 
-329.
+328.
 
 (C:\Users\amigo\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\omxzplm.fd
 File: omxzplm.fd 2002/09/08 Fontinst v1.914 font definitions for OMX/zplm.
 )
 LaTeX Font Info:    Trying to load font information for OT1+zplm on input line 
-329.
+328.
 
 (C:\Users\amigo\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ot1zplm.fd
 File: ot1zplm.fd 2002/09/08 Fontinst v1.914 font definitions for OT1/zplm.
 )
 LaTeX Font Info:    Trying to load font information for U+fplmbb on input line 
-329.
+328.
 
 (C:\Users\amigo\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ufplmbb.fd
 File: ufplmbb.fd 2003/10/30 Fontinst v1.914 font definitions for U/fplmbb.
 )
 
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 354.
+(caption)                particular \caption on input line 353.
 See the caption package documentation for explanation.
 
-LaTeX Font Info:    Calculating math sizes for size <20> on input line 465.
+LaTeX Font Info:    Calculating math sizes for size <20> on input line 464.
 
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 531.
+(caption)                particular \caption on input line 530.
 See the caption package documentation for explanation.
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 545--547
+Underfull \hbox (badness 10000) in paragraph at lines 544--546
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 548--550
+Underfull \hbox (badness 10000) in paragraph at lines 547--549
 
  []
 
@@ -1073,25 +1073,25 @@ File: images/[Brandenburg][Circular][Euclidean]NO_CI.png Graphic file (type png
 )
 <use images/[Brandenburg][Circular][Euclidean]NO_CI.png>
 Package pdftex.def Info: images/[Brandenburg][Circular][Euclidean]NO_CI.png  us
-ed on input line 690.
-(pdftex.def)             Requested size: 473.69293pt x 398.33858pt.
+ed on input line 691.
+(pdftex.def)             Requested size: 456.7734pt x 384.1122pt.
 <images/[Brandenburg][Circular][Manhattan]NO_CI.png, id=36, 500.8311pt x 500.83
 11pt>
 File: images/[Brandenburg][Circular][Manhattan]NO_CI.png Graphic file (type png
 )
 <use images/[Brandenburg][Circular][Manhattan]NO_CI.png>
 Package pdftex.def Info: images/[Brandenburg][Circular][Manhattan]NO_CI.png  us
-ed on input line 697.
-(pdftex.def)             Requested size: 473.69293pt x 398.33858pt.
+ed on input line 698.
+(pdftex.def)             Requested size: 456.7734pt x 384.1122pt.
 <images/Sowing suitability.png, id=38, 46.9755pt x 339.669pt>
 File: images/Sowing suitability.png Graphic file (type png)
 <use images/Sowing suitability.png>
-Package pdftex.def Info: images/Sowing suitability.png  used on input line 702.
+Package pdftex.def Info: images/Sowing suitability.png  used on input line 703.
 
-(pdftex.def)             Requested size: 55.09084pt x 398.33858pt.
+(pdftex.def)             Requested size: 53.12325pt x 384.1122pt.
 
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 703.
+(caption)                particular \caption on input line 704.
 See the caption package documentation for explanation.
 
 <images/[Saxony][Circular][Euclidean]NO_CI.png, id=39, 500.8311pt x 500.8311pt>
@@ -1099,23 +1099,23 @@ See the caption package documentation for explanation.
 File: images/[Saxony][Circular][Euclidean]NO_CI.png Graphic file (type png)
 <use images/[Saxony][Circular][Euclidean]NO_CI.png>
 Package pdftex.def Info: images/[Saxony][Circular][Euclidean]NO_CI.png  used on
- input line 716.
-(pdftex.def)             Requested size: 473.69293pt x 398.33858pt.
+ input line 717.
+(pdftex.def)             Requested size: 456.7734pt x 384.1122pt.
 <images/[Saxony][Circular][Manhattan]NO_CI.png, id=41, 500.8311pt x 500.8311pt>
 
 File: images/[Saxony][Circular][Manhattan]NO_CI.png Graphic file (type png)
 <use images/[Saxony][Circular][Manhattan]NO_CI.png>
 Package pdftex.def Info: images/[Saxony][Circular][Manhattan]NO_CI.png  used on
- input line 723.
-(pdftex.def)             Requested size: 473.69293pt x 398.33858pt.
+ input line 724.
+(pdftex.def)             Requested size: 456.7734pt x 384.1122pt.
 File: images/Sowing suitability.png Graphic file (type png)
 <use images/Sowing suitability.png>
-Package pdftex.def Info: images/Sowing suitability.png  used on input line 728.
+Package pdftex.def Info: images/Sowing suitability.png  used on input line 729.
 
-(pdftex.def)             Requested size: 55.09084pt x 398.33858pt.
+(pdftex.def)             Requested size: 53.12325pt x 384.1122pt.
 
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 729.
+(caption)                particular \caption on input line 730.
 See the caption package documentation for explanation.
 
 <images/[Bavaria][Circular][Euclidean]NO_CI.png, id=43, 500.8311pt x 500.8311pt
@@ -1123,23 +1123,23 @@ See the caption package documentation for explanation.
 File: images/[Bavaria][Circular][Euclidean]NO_CI.png Graphic file (type png)
 <use images/[Bavaria][Circular][Euclidean]NO_CI.png>
 Package pdftex.def Info: images/[Bavaria][Circular][Euclidean]NO_CI.png  used o
-n input line 741.
-(pdftex.def)             Requested size: 473.69293pt x 398.33858pt.
+n input line 742.
+(pdftex.def)             Requested size: 456.7734pt x 384.1122pt.
 <images/[Bavaria][Circular][Manhattan]NO_CI.png, id=45, 500.8311pt x 500.8311pt
 >
 File: images/[Bavaria][Circular][Manhattan]NO_CI.png Graphic file (type png)
 <use images/[Bavaria][Circular][Manhattan]NO_CI.png>
 Package pdftex.def Info: images/[Bavaria][Circular][Manhattan]NO_CI.png  used o
-n input line 748.
-(pdftex.def)             Requested size: 473.69293pt x 398.33858pt.
+n input line 749.
+(pdftex.def)             Requested size: 456.7734pt x 384.1122pt.
 File: images/Sowing suitability.png Graphic file (type png)
 <use images/Sowing suitability.png>
-Package pdftex.def Info: images/Sowing suitability.png  used on input line 753.
+Package pdftex.def Info: images/Sowing suitability.png  used on input line 754.
 
-(pdftex.def)             Requested size: 55.09084pt x 398.33858pt.
+(pdftex.def)             Requested size: 53.12325pt x 384.1122pt.
 
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 754.
+(caption)                particular \caption on input line 755.
 See the caption package documentation for explanation.
 
 (poster.bbl
@@ -1206,11 +1206,11 @@ Type  I <command> <return>  to replace it with another command,
 or  <return>  to continue without it.
 
 
-Package fancyhdr Warning: \headheight is too small (530.0pt): 
+Package fancyhdr Warning: \headheight is too small (515.0pt): 
 (fancyhdr)                Make it at least 540.96524pt, for example:
 (fancyhdr)                \setlength{\headheight}{540.96524pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-10.96524pt}.
+(fancyhdr)                \addtolength{\topmargin}{-25.96524pt}.
 
 [1{C:/Users/amigo/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/am
 igo/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}
@@ -1231,11 +1231,11 @@ Package rerunfilecheck Info: File `poster.out' has not changed.
 Here is how much of TeX's memory you used:
  26308 strings out of 467867
  509996 string characters out of 5418334
- 1088252 words of memory out of 5000000
+ 1090010 words of memory out of 5000000
  54649 multiletter control sequences out of 15000+600000
  712925 words of font info for 258 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 132i,19n,135p,1253b,1217s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 132i,19n,135p,1387b,1213s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/amigo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
 cmex10.pfb><C:/Users/amigo/AppData/Local/Programs/MiKTeX/fonts/type1/public/ams
 fonts/cm/cmmi10.pfb><C:/Users/amigo/AppData/Local/Programs/MiKTeX/fonts/type1/p
@@ -1250,7 +1250,7 @@ ata/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/amigo/A
 ppData/Local/Programs/MiKTeX/fonts/type1/urw/palatino/uplb8a.pfb><C:/Users/amig
 o/AppData/Local/Programs/MiKTeX/fonts/type1/urw/palatino/uplr8a.pfb><C:/Users/a
 migo/AppData/Local/Programs/MiKTeX/fonts/type1/urw/palatino/uplri8a.pfb>
-Output written on poster.pdf (1 page, 3593134 bytes).
+Output written on poster.pdf (1 page, 3593229 bytes).
 PDF statistics:
  191 PDF objects out of 1000 (max. 8388607)
  39 named destinations out of 1000 (max. 500000)

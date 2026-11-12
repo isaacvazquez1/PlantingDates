@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.19)  4 NOV 2026 10:05
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.19)  11 NOV 2026 14:20
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -3612,10 +3612,6 @@ LaTeX Info: Redefining \% on input line 34.
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
-
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
 Package rerunfilecheck Info: File `Paper.out' has not changed.
 (rerunfilecheck)             Checksum: D4DF48E0648F1421A200DF3C9189D088;3252.
  )
@@ -3626,7 +3622,7 @@ Package rerunfilecheck Info: File `Paper.out' has not changed.
 Here is how much of TeX's memory you used:
  40748 strings out of 467867
  929242 string characters out of 5418334
- 1333614 words of memory out of 5000000
+ 1333694 words of memory out of 5000000
  68810 multiletter control sequences out of 15000+600000
  713501 words of font info for 109 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191

@@ -63,13 +63,13 @@
 \setlength{\paperwidth}{90cm}
 \setlength{\paperheight}{120cm}
 \setlength{\textwidth}{82.5cm}
-\setlength{\textheight}{101.5cm}
+\setlength{\textheight}{102cm}
 
 \setlength{\oddsidemargin}{1cm}
 \setlength{\evensidemargin}{\oddsidemargin}
 \setlength{\marginparwidth}{1cm}
 \setlength{\topmargin}{-0.4in}
-\setlength{\headheight}{530pt}
+\setlength{\headheight}{515pt}
 \setlength{\headsep}{-1.8in}
 \setlength{\footskip}{1in}
 \setlength{\voffset}{0pt}
@@ -81,7 +81,7 @@
 \definecolor{dkblue}{rgb}{0,0,0.47}
 \definecolor{ssllhblue}{rgb}{.65,.75,0.89}
 \definecolor{ssldkblue}{rgb}{0.0,0.39,.67}
-\definecolor{uaeh}{rgb}{0.3804, 0.0706, 0.1961}
+\definecolor{uaeh}{rgb}{0.3843,0.0745,0.2000}
 %% Redefine the named font sizes so we can keep most of the code.
 \renewcommand{\LARGE}{\fontsize{76pt}{82pt}\selectfont}
 \renewcommand{\Large}{\fontsize{42pt}{0pt}\selectfont}

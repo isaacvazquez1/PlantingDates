@@ -20,6 +20,7 @@
 %No indent
 \setlength\parindent{0pt}
 
+
 %Space before and after some commands
 \usepackage{titlesec}
 %\titlespacing{\section}{0pt}{\parskip}{-\parskip}
@@ -107,9 +108,7 @@ $^1$INFOTEC, Centro de Investigación e Innovación en Tecnologías de la Inform
 
     
 \section*{Introduction}
-The progression and duration of crop developmental stages are largely driven by environmental conditions \cite{Liu_2026}. Climate change is expected to alter the timing and duration of these stages \cite{Peltonen-Sainio_2007,Patil_2010}. According to Baum \textit{et al.} (2019) \cite{Baum_2019}, sowing dates may account for up to 70\% of maize yield variability. Depending on geographical location, maize sowing dates may remain unchanged or shift earlier or later in the year \cite{Mason_2018}. Climate change projections suggest that northern European regions, including Germany, may become increasingly suitable for maize cultivation \cite{Miedaner_2021}.
-In Germany, maize sowing dates have shifted towards earlier dates, as illustrated in Figure \ref{fig:Historical_sowing_dates}. This shift has been associated with climate change and has intensified since the late 1980s \cite{CHMIELEWSKI_2004}. Traditionally, phenological event timing is predicted using Growing Degree Days (GDD), an approach based primarily on air temperature \cite{AMARE_2023}. In this context, we developed a probabilistic model based on four variables to predict maize sowing windows for each of the three German federal states considered in this study: Bavaria, Brandenburg, and Saxony, see Figure \ref{fig:Area_of_study}. A region encompassing approximately 55\% of the country's area devoted to major crops \cite{Duden_2024}.
-
+The progression and duration of crop developmental stages are largely determined by environmental conditions \cite{Liu_2026}. Climate change is expected to alter the timing and duration of these stages \cite{Patil_2010, Peltonen-Sainio_2007}. Sowing dates are particularly important, accounting for up to 70\% of maize yield variability \cite{Baum_2019}. Depending on geographical location, maize sowing dates may remain unchanged or shift earlier or later in the year \cite{Mason_2018}. Climate projections suggest that northern European regions, including Germany, may become increasingly suitable for maize cultivation \cite{Miedaner_2021}. In Germany, sowing dates have shifted towards earlier dates, a trend associated with climate change that has intensified since the late 1980s \cite{CHMIELEWSKI_2004}, see Figure \ref{fig:Historical_sowing_dates}. Traditionally, phenological events have been predicted using Growing Degree Days (GDD), an approach based primarily on mean air temperature \cite{AMARE_2023}. In this study, we developed a probabilistic model incorporating four variables to predict maize sowing windows in three German federal states: Bavaria, Brandenburg, and Saxony, see Figure \ref{fig:Area_of_study}. Together, these states account for approximately 55\% of Germany's area devoted to major crops \cite{Duden_2024}.
 
 
 % \cite{Olesen_2012}.
@@ -532,7 +531,7 @@ For this work, only $p\in\{1,2\}$ was considered; i.e., Manhattan and Euclidean 
 	%\label{fig:KS_test}
 \end{figure}
 
-In Figure \ref{fig:Graph}, vertices $D_i$ represent the days of the year (DOY), whereas $F$ represents failure. Let $ \displaystyle X=\{X_n\}_{n\in\mathbb{N}_0}$ be a random walk on this directed graph. If $X_0=D_i$, for some $i\in\{1,\ldots,365\}$, a viable maize seed is considered to have been sown on the $i$-th DOY. Otherwise, if $X_0=F$, the seed is considered non-viable. For $t\geq 1$, if $X_t=D_j$, for some $j\in\{1,\ldots,365\}$, the germination process is considered successful up to the $j$-th DOY, whereas $X_t=F$ indicates germination failure due to unfavorable environmental conditions. Furthermore, if $X_t=D_j$, the process continues to the next DOY provided that
+In Figure \ref{fig:Graph}, vertices $D_i$ represent the days of the year (DOY), whereas $F$ represents failure. Let $ \displaystyle X=\{X_t\}_{t\in\mathbb{N}_0}$ be a random walk on this directed graph. If $X_0=D_i$, for some $i\in\{1,\ldots,365\}$, a viable maize seed is considered to have been sown on the $i$-th DOY. Otherwise, if $X_0=F$, the seed is considered non-viable. For $t\geq 1$, if $X_t=D_j$, for some $j\in\{1,\ldots,365\}$, the germination process is considered successful up to the $j$-th DOY, whereas $X_t=F$ indicates germination failure due to unfavorable environmental conditions. Furthermore, if $X_t=D_j$, the process continues to the next DOY provided that
 \begin{equation}
 	u_t\leq \lambda_{(j+1)\bmod365},
 \end{equation}
@@ -678,26 +677,28 @@ which corresponds to a minimum environmental suitability threshold of 70\% over 
 
 \vspace{-1cm}\section*{Results}%
 
-The predicted sowing windows for Brandenburg, Saxony, and Bavaria, obtained using the Manhattan and Euclidean distances, are presented in Figures \ref{fig:Brandenburg}, \ref{fig:Saxony}, and \ref{fig:Bavaria}, respectively. Sowing windows identified according to the criterion in Equation  \eqref{eq:threshold} are shown in green. Both distance-based approaches identify periods of environmental suitability for maize sowing, although differences are observed in their temporal extent and location. Remarkably, the Manhattan distance yields narrower sowing windows, whereas the Euclidean distance leads to broader periods.
+The predicted sowing windows for Brandenburg, Saxony, and Bavaria, obtained using the Manhattan and Euclidean distances, are presented in Figures  \ref{fig:Brandenburg}, \ref{fig:Saxony}, and \ref{fig:Bavaria}, respectively. Sowing windows identified according to the criterion in Equation \eqref{eq:threshold} are shown in green. Two distinct periods of high environmental suitability for maize sowing were identified across the three regions, although their timing varies by region. Both distance-based approaches capture these periods, but differences are observed in their temporal extent and location. Remarkably, the Manhattan distance yields narrower sowing windows, whereas the Euclidean distance leads to broader periods of environmental suitability.
+
+
 \begin{figure}
 	\centering
 	\subfloat[
 	\centering Predictions based on Manhattan distance.
 	]{
 		\includegraphics[
-		height=14cm, trim={0 1.4cm 0 1.4cm},clip
+		height=13.5cm, trim={0 1.4cm 0 1.4cm},clip
 		]{images/[Brandenburg][Circular][Euclidean]NO_CI.png}
 	}
 	\subfloat[
 	\centering Predictions based on Euclidean distance.
 	]{
 		\includegraphics[
-		height=14cm, trim={0 1.4cm 0 1.4cm},clip
+		height=13.5cm, trim={0 1.4cm 0 1.4cm},clip
 		]{images/[Brandenburg][Circular][Manhattan]NO_CI.png}
 	}
 	\subfloat{\raisebox{0cm}{
 			\includegraphics[
-			height=14cm
+			height=13.5cm
 			]{images/Sowing suitability.png}}
 	}
 	\caption{Sowing windows for Brandenburg.}
@@ -711,19 +712,19 @@ The predicted sowing windows for Brandenburg, Saxony, and Bavaria, obtained usin
 	\centering Predictions based on Manhattan distance.
 	]{
 		\includegraphics[
-		height=14cm, trim={0 1.4cm 0 1.4cm},clip
+		height=13.5cm, trim={0 1.4cm 0 1.4cm},clip
 		]{images/[Saxony][Circular][Euclidean]NO_CI.png}
 	}
 	\subfloat[
 	\centering  Predictions based on Euclidean distance.
 	]{
 		\includegraphics[
-		height=14cm, trim={0 1.4cm 0 1.4cm},clip
+		height=13.5cm, trim={0 1.4cm 0 1.4cm},clip
 		]{images/[Saxony][Circular][Manhattan]NO_CI.png}
 	}
 	\subfloat{\raisebox{0cm}{
 			\includegraphics[
-			height=14cm
+			height=13.5cm
 			]{images/Sowing suitability.png}}
 	}
 	\caption{Sowing windows for Saxony.}
@@ -736,19 +737,19 @@ The predicted sowing windows for Brandenburg, Saxony, and Bavaria, obtained usin
 	\centering Predictions based on Manhattan distance.
 	]{
 		\includegraphics[
-		height=14cm, trim={0 1.4cm 0 1.4cm},clip
+		height=13.5cm, trim={0 1.4cm 0 1.4cm},clip
 		]{images/[Bavaria][Circular][Euclidean]NO_CI.png}
 	}
 	\subfloat[
 	\centering  Predictions based on Euclidean distance.
 	]{
 		\includegraphics[
-		height=14cm, trim={0 1.4cm 0 1.4cm},clip
+		height=13.5cm, trim={0 1.4cm 0 1.4cm},clip
 		]{images/[Bavaria][Circular][Manhattan]NO_CI.png}
 	}
 	\subfloat{\raisebox{0cm}{
 		\includegraphics[
-		height=14cm
+		height=13.5cm
 		]{images/Sowing suitability.png}}
 	}
 	\caption{Sowing windows for Bavaria.}
@@ -801,9 +802,8 @@ The predicted sowing windows for Brandenburg, Saxony, and Bavaria, obtained usin
 
 
 \vspace*{-1cm} \section*{Conclusions}
-The proposed probabilistic model predicts region-specific sowing windows for Brandenburg, Saxony, and Bavaria, accounting for differences in environmental conditions across regions. The predicted windows during the first half of the year are consistent with the spring-sowing season of maize in Germany. Although additional windows are identified during the second half of the year, these should be interpreted with caution, as subsequent winter conditions may limit crop development. Therefore, their practical suitability requires further assessment beyond the sowing-to-emergence period.
+The proposed probabilistic model predicts region-specific sowing windows for Brandenburg, Saxony, and Bavaria, accounting for differences in environmental conditions across regions. These results highlight the potential of the model to support the development of differentiated sowing calendars adapted to regional environmental conditions. The predicted windows during the first half of the year are consistent with the spring-sowing season of maize in Germany. Although additional windows are identified during the second half of the year, these should be interpreted with caution, as subsequent winter conditions may limit crop development. Therefore, their practical suitability requires further assessment beyond the sowing-to-emergence period.
 
-%Fluctuaction essays
 \fontsize{18pt}{1pt}\selectfont
 
 \bibliographystyle{abbrv}
