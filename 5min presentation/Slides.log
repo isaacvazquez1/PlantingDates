@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.19)  10 NOV 2026 16:58
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.19)  19 NOV 2026 17:02
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2547,16 +2547,16 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 Package rerunfilecheck Info: File `Slides.out' has not changed.
-(rerunfilecheck)             Checksum: B5974FD63C36C807F53838607D941B85;1540.
+(rerunfilecheck)             Checksum: E472FA1823F6CA1301CFAA926220DDFF;1553.
  ) 
 Here is how much of TeX's memory you used:
  44367 strings out of 467867
  1072108 string characters out of 5418334
- 1617586 words of memory out of 5000000
+ 1617613 words of memory out of 5000000
  72280 multiletter control sequences out of 15000+600000
  652159 words of font info for 126 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 128i,14n,144p,1408b,1368s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 128i,14n,144p,1421b,1368s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\amigo\AppData\Local\MiKTeX\fonts/pk/ljfour/public/mathabx/dpi657\m
 athx10.pk> <C:\Users\amigo\AppData\Local\MiKTeX\fonts/pk/ljfour/public/wasy/dpi
 657\wasy10.pk><C:/Users/amigo/AppData/Local/Programs/MiKTeX/fonts/type1/public/
@@ -2581,7 +2581,7 @@ rs/amigo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb
 msy8.pfb><C:/Users/amigo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfo
 nts/cm/cmtt8.pfb><C:/Users/amigo/AppData/Local/Programs/MiKTeX/fonts/type1/publ
 ic/amsfonts/symbols/msbm10.pfb>
-Output written on Slides.pdf (66 pages, 44868525 bytes).
+Output written on Slides.pdf (66 pages, 44868539 bytes).
 PDF statistics:
  884 PDF objects out of 1000 (max. 8388607)
  159 named destinations out of 1000 (max. 500000)

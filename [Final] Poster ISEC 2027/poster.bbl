@@ -1,0 +1,83 @@
+\begin{thebibliography}{10}
+
+\bibitem{AMARE_2023}
+M.~Amare and B.~Balana.
+\newblock Climate change, income sources, crop mix, and input use decisions:
+  Evidence from nigeria.
+\newblock {\em Ecological Economics}, 211:107892, 2023.
+
+\bibitem{Baum_2019}
+M.~Baum, S.~Archontoulis, and M.~Licht.
+\newblock Planting date, hybrid maturity, and weather effects on maize yield
+  and crop stage.
+\newblock {\em Agronomy Journal}, 111(1):303--313, 2019.
+
+\bibitem{CHMIELEWSKI_2004}
+F.~Chmielewski, A.~Müller, and E.~Bruns.
+\newblock Climate changes and trends in phenology of fruit trees and field
+  crops in germany, 1961–2000.
+\newblock {\em Agricultural and Forest Meteorology}, 121(1):69--78, 2004.
+
+\bibitem{Duden_2024}
+C.~Duden, C.~Nacke, and F.~Offermann.
+\newblock German yield and area data for 11 crops from 1979 to 2021 at a
+  harmonized spatial resolution of 397 districts.
+\newblock {\em Scientific Data}, 11(1), Jan. 2024.
+
+\bibitem{DWD_soilmoisture_maize}
+{DWD Climate Data Center (CDC)}.
+\newblock Daily grids of mean soil moisture under maize for germany, version
+  v1.0, 2024.
+\newblock Accessed August 5, 2026, at
+  \url{https://opendata.dwd.de/climate_environment/CDC/grids_germany/daily/soil_moisture/maize/}.
+
+\bibitem{DWD_soiltemperature}
+{DWD Climate Data Center (CDC)}.
+\newblock Daily grids of soil temperature at 5 cm depth, 2025.
+\newblock Accessed July 29, 2026, at
+  \url{https://opendata.dwd.de/climate_environment/CDC/grids_germany/daily/soil_temperature_5cm/}.
+
+\bibitem{DWD_HYRAS_RelHumidity}
+{DWD Climate Data Center (CDC)}.
+\newblock {Raster data set of mean relative humidity in \% for Germany -
+  HYRAS-DE-HURS v6-1, Version v6-1}, 2025.
+\newblock Accessed July 31, 2026, at
+  \url{https://opendata.dwd.de/climate_environment/CDC/grids_germany/daily/hyras_de/humidity/}.
+
+\bibitem{DWD_HYRAS_MeanTemp}
+{DWD Climate Data Center (CDC)}.
+\newblock {Raster data set of mean temperature in $^\circ$ C for Germany -
+  HYRAS-DE-TAS v6-1, Version v6-1}, 2025.
+\newblock Accessed July 31, 2026, at
+  \url{https://opendata.dwd.de/climate_environment/CDC/grids_germany/daily/hyras_de/air_temperature_mean/}.
+
+\bibitem{Liu_2026}
+Z.~Liu.
+\newblock {\em Crop Phenology: Timing is everything}, page 257–294.
+\newblock Springer Nature Singapore, 2026.
+
+\bibitem{Mason_2018}
+S.~Mason, T.~Galusha, and Z.~Kmail.
+\newblock Planting date influence on yield of drought-tolerant maize with
+  different maturity classifications.
+\newblock {\em Agronomy Journal}, 110(1):293--299, 2018.
+
+\bibitem{Miedaner_2021}
+T.~Miedaner and P.~Juroszek.
+\newblock Global warming and increasing maize cultivation demand comprehensive
+  efforts in disease and insect resistance breeding in north-western europe.
+\newblock {\em Plant Pathology}, 70(5):1032--1046, 2021.
+
+\bibitem{Patil_2010}
+R.~Patil, M.~L{\ae}gdsman, J.~Olesen, and J.~Porter.
+\newblock Growth and yield response of winter wheat to soil warming and
+  rainfall patterns.
+\newblock {\em The Journal of Agricultural Science}, 148(5):553–566, 2010.
+
+\bibitem{Peltonen-Sainio_2007}
+P.~Peltonen-Sainio, A.~Kangas, Y.~Salo, and L.~Jauhiainen.
+\newblock Grain number dominates grain weight in temperate cereal yield
+  determination: Evidence based on 30 years of multi-location trials.
+\newblock {\em Field Crops Research}, 100(2-3):179–188, Feb. 2007.
+
+\end{thebibliography}
